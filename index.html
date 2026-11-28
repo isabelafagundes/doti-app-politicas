@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doti</title>
+<style>
+:root { --bg:#f3f0ff; --ink:#23233a; --muted:#5d5d78; --accent:#5b53d6; --card:#ffffff; --line:#dcd8f0; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#171726; --ink:#ececf6; --muted:#a9a9c4; --accent:#a39cff; --card:#20203a; --line:#33334f; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:42rem; margin:0 auto; padding:1.5rem 1rem 4rem; }
+nav.langs { display:flex; gap:.5rem; flex-wrap:wrap; margin:0 0 1.5rem; }
+nav.langs a { padding:.4rem .9rem; border:1px solid var(--line); border-radius:999px; background:var(--card); text-decoration:none; color:var(--accent); font-weight:600; }
+section.doc { background:var(--card); border:1px solid var(--line); border-radius:1.25rem; padding:1.25rem 1.25rem 1.5rem; margin:0 0 1.5rem; }
+h1 { font-size:1.6rem; line-height:1.2; margin:.2rem 0 .4rem; }
+h2 { font-size:1.15rem; margin:1.6rem 0 .4rem; color:var(--accent); }
+p { margin:.5rem 0; }
+ul { margin:.5rem 0; padding-left:1.3rem; }
+li { margin:.25rem 0; }
+.meta { color:var(--muted); font-size:.9rem; }
+a { color:var(--accent); }
+footer { color:var(--muted); font-size:.85rem; margin-top:2rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Doti</h1>
+<section class="doc" lang="pt">
+<h2>Português</h2>
+<p>Um lembrete calmo e privado para a rotina de anticoncepcional.</p>
+<ul>
+<li><a href="privacidade.html#pt">Política de Privacidade</a></li>
+<li><a href="termos.html#pt">Termos de Uso</a></li>
+</ul>
+</section>
+<section class="doc" lang="en">
+<h2>English</h2>
+<p>A calm, private reminder for your birth control routine.</p>
+<ul>
+<li><a href="privacidade.html#en">Privacy Policy</a></li>
+<li><a href="termos.html#en">Terms of Use</a></li>
+</ul>
+</section>
+<section class="doc" lang="es">
+<h2>Español</h2>
+<p>Un recordatorio tranquilo y privado para tu rutina de anticonceptivo.</p>
+<ul>
+<li><a href="privacidade.html#es">Política de Privacidad</a></li>
+<li><a href="termos.html#es">Términos de Uso</a></li>
+</ul>
+</section>
+<footer>Isabela F. Apps · <a href="mailto:isabelafapps@gmail.com">isabelafapps@gmail.com</a></footer>
+</main>
+</body>
+</html>
